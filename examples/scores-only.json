@@ -1,0 +1,22 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.zoover.nl/a/113090/sunrise-garden-beach-resort"
+    },
+    {
+      "url": "https://www.zoover.nl/a/128192/side-mare-resort-spa"
+    },
+    {
+      "url": "https://www.zoover.nl/a/91604/rhodos-horizon-resort"
+    },
+    {
+      "url": "https://www.zoover.nl/a/78722/h10-salou-princess"
+    },
+    {
+      "url": "https://www.zoover.nl/a/77477/riu-gran-canaria"
+    }
+  ],
+  "cutoffDate": "2035-01-01",
+  "maxReviewsPerHotel": 1,
+  "alwaysReturnSummary": true
+}

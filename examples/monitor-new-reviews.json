@@ -1,0 +1,10 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.zoover.nl/a/159313/bellagio-beach-resort-spa"
+    }
+  ],
+  "cutoffDate": "2026-12-01",
+  "maxReviewsPerHotel": 50,
+  "alwaysReturnSummary": true
+}
